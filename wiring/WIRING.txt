@@ -1,0 +1,4 @@
+ESP32-S3 MASTER: GPIO4 -- pushbutton (opposite switch side) -- GND. INPUT_PULLUP.
+ESP32 DevKit SLAVE 1: GPIO2 -- 220 ohm resistor -- (+) LED1; (-) LED1 -- GND.
+ESP32 DevKit SLAVE 2: GPIO2 -- 220 ohm resistor -- (+) LED2; (-) LED2 -- GND.
+The three boards communicate via BLE; USB power for each board, no interboard jumper wires.
